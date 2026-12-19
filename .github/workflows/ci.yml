@@ -1,0 +1,19 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  rust-verification:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Run kmall-rs & raytrace-cpu verification suite
+        run: cargo test --release -p kmall-rs -p raytrace-cpu -- --nocapture
+      - name: Check full workspace compilation
+        run: cargo check --workspace

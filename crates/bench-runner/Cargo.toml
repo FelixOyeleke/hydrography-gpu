@@ -1,0 +1,13 @@
+[package]
+name = "bench-runner"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+kmall-rs = { path = "../kmall-rs" }
+raytrace-cpu = { path = "../raytrace-cpu" }
+raytrace-gpu = { path = "../raytrace-gpu" }
+boresight-opt = { path = "../boresight-opt" }
+rayon = "1.10"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"

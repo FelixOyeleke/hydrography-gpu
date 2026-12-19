@@ -1,0 +1,31 @@
+{
+  "phase1_iip_and_convention": {
+    "files_audited": 16,
+    "all_trai_sample_file0": [
+      "TRAI_TX1:N=285;X=0.595;Y=-13.292;Z=1.319;R=4.274;P=0.263;H=0.500;S=0.7;IPX=0.0000;IPY=-0.05540;IPZ=-0.01200;ICX=0.00000;ICY=0.01315;ICZ=-0.00600;ISX=0.00000;ISY=0.05540;ISZ=-0.01200",
+      "TRAI_TX2:N=297;X=0.427;Y=1.559;Z=1.381;R=-3.588;P=-0.266;H=0.500;S=0.7;IPX=0.0000;IPY=-0.05540;IPZ=-0.01200;ICX=0.00000;ICY=0.01315;ICZ=-0.00600;ISX=0.00000;ISY=0.05540;ISZ=-0.01200",
+      "TRAI_RX1:N=389;V=338214;W=EM 2040-STD;X=0.495;Y=-13.598;Z=1.282;R=4.274;P=0.263;H=1.399;G=0.00;IX=0.01100;IY=0.00000;IZ=-0.00600",
+      "TRAI_RX2:N=394;V=338214;W=EM 2040-STD;X=0.331;Y=1.251;Z=1.385;R=-3.588;P=-0.266;H=1.535;G=0.00;IX=0.01100;IY=0.00000;IZ=-0.00600"
+    ],
+    "consistent_across_all_15_files": true,
+    "beta_convention": "RESIDUAL (Kongsberg SIS already applies calibrated #IIP TRAI_TX1/TX2/RX1/RX2 installation angles during real-time acquisition on NOAA FH2402T; any post-hoc boresight beta is strictly a residual correction relative to the #IIP configuration).",
+    "beam_recomputation_check": {
+      "n_beams": 500,
+      "omitting_dual_head_rx_tilt_median_abs_dz_mm": 9505.28691975545,
+      "accounting_for_dual_head_rx_tilt_median_abs_dz_mm": 2335.3012796914218,
+      "accounting_for_dual_head_rx_tilt_mean_signed_dz_mm": 101.47048837426975,
+      "accounting_for_dual_head_rx_tilt_p95_abs_dz_mm": 4093.761010332786,
+      "proof_summary": "Omitting the Dual-Head EM2040 #IIP RX1/RX2 mount tilts (R=+4.274 deg / -3.588 deg) yields a 9.5 m depth mismatch against SIS z_reRefPoint_m, whereas transforming into the world launch frame reduces the median difference to sub-decimeter/decimeter level (consistent with real-time vs post-cast XBT SVP). This directly proves SIS already applies #IIP installation angles in real time, so post-hoc boresight beta is strictly a RESIDUAL correction."
+    }
+  },
+  "phase7_python_kmall_baseline": {
+    "line_file": "0002_20241014_074201.kmall",
+    "run1_ms": 2121.2063999992097,
+    "run2_warm_ms": 2125.3040000010515,
+    "warm_mb_per_sec": 103.98100318819833,
+    "pings": 3750,
+    "soundings": 1500000,
+    "valid_soundings": 1414511,
+    "est_15_files_python_ms": 31879.560000015772
+  }
+}

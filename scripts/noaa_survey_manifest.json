@@ -1,0 +1,97 @@
+{
+  "survey_id": "FH2402T",
+  "project_id": "OPR-A366-FH-24",
+  "associated_h_survey": "H13998",
+  "vessel": "NOAA Ship Ferdinand R. Hassler (S250)",
+  "sonar": "Kongsberg EM 2040 Dual-Head (Dual Tx / Dual Rx)",
+  "positioning": "Applanix POS/MV (NAD83)",
+  "location": "Gulf of Maine, North Atlantic Ocean",
+  "dates": "2024-10-14 and 2024-10-24 (Cruise 2024-10-08 to 2024-11-08)",
+  "archive_source": "NOAA National Centers for Environmental Information (NCEI)",
+  "license": "U.S. Government Public Domain (17 U.S.C. § 105)",
+  "metadata_url": "https://data.ngdc.noaa.gov/platforms/ocean/ships/ferdinand_r._hassler/FH2402T/multibeam/data/version1/metadata/FH2402T-metadata.json.gz",
+  "svp_archive_url": "https://data.ngdc.noaa.gov/platforms/ocean/ships/ferdinand_r._hassler/FH2402T/multibeam/data/version1/ancillary/FH2402T_SVP.tar.gz",
+  "primary_svp_file": "FH2402T_SVP/SVP/2024-298/XBT0022_20241023222552_H13998.svp",
+  "kmall_files": [
+    {
+      "gz_filename": "0001_20241014_071226.kmall.gz",
+      "kmall_filename": "0001_20241014_071226.kmall",
+      "url": "https://data.ngdc.noaa.gov/platforms/ocean/ships/ferdinand_r._hassler/FH2402T/multibeam/data/version1/MB/em2040/0001_20241014_071226.kmall.gz"
+    },
+    {
+      "gz_filename": "0002_20241014_074201.kmall.gz",
+      "kmall_filename": "0002_20241014_074201.kmall",
+      "url": "https://data.ngdc.noaa.gov/platforms/ocean/ships/ferdinand_r._hassler/FH2402T/multibeam/data/version1/MB/em2040/0002_20241014_074201.kmall.gz"
+    },
+    {
+      "gz_filename": "0003_20241014_081201.kmall.gz",
+      "kmall_filename": "0003_20241014_081201.kmall",
+      "url": "https://data.ngdc.noaa.gov/platforms/ocean/ships/ferdinand_r._hassler/FH2402T/multibeam/data/version1/MB/em2040/0003_20241014_081201.kmall.gz"
+    },
+    {
+      "gz_filename": "0004_20241014_084201.kmall.gz",
+      "kmall_filename": "0004_20241014_084201.kmall",
+      "url": "https://data.ngdc.noaa.gov/platforms/ocean/ships/ferdinand_r._hassler/FH2402T/multibeam/data/version1/MB/em2040/0004_20241014_084201.kmall.gz"
+    },
+    {
+      "gz_filename": "0005_20241014_091201.kmall.gz",
+      "kmall_filename": "0005_20241014_091201.kmall",
+      "url": "https://data.ngdc.noaa.gov/platforms/ocean/ships/ferdinand_r._hassler/FH2402T/multibeam/data/version1/MB/em2040/0005_20241014_091201.kmall.gz"
+    },
+    {
+      "gz_filename": "0006_20241014_094201.kmall.gz",
+      "kmall_filename": "0006_20241014_094201.kmall",
+      "url": "https://data.ngdc.noaa.gov/platforms/ocean/ships/ferdinand_r._hassler/FH2402T/multibeam/data/version1/MB/em2040/0006_20241014_094201.kmall.gz"
+    },
+    {
+      "gz_filename": "0007_20241014_101201.kmall.gz",
+      "kmall_filename": "0007_20241014_101201.kmall",
+      "url": "https://data.ngdc.noaa.gov/platforms/ocean/ships/ferdinand_r._hassler/FH2402T/multibeam/data/version1/MB/em2040/0007_20241014_101201.kmall.gz"
+    },
+    {
+      "gz_filename": "0008_20241014_104201.kmall.gz",
+      "kmall_filename": "0008_20241014_104201.kmall",
+      "url": "https://data.ngdc.noaa.gov/platforms/ocean/ships/ferdinand_r._hassler/FH2402T/multibeam/data/version1/MB/em2040/0008_20241014_104201.kmall.gz"
+    },
+    {
+      "gz_filename": "0048_20241024_010035.kmall.gz",
+      "kmall_filename": "0048_20241024_010035.kmall",
+      "url": "https://data.ngdc.noaa.gov/platforms/ocean/ships/ferdinand_r._hassler/FH2402T/multibeam/data/version1/MB/em2040/0048_20241024_010035.kmall.gz"
+    },
+    {
+      "gz_filename": "0049_20241024_013035.kmall.gz",
+      "kmall_filename": "0049_20241024_013035.kmall",
+      "url": "https://data.ngdc.noaa.gov/platforms/ocean/ships/ferdinand_r._hassler/FH2402T/multibeam/data/version1/MB/em2040/0049_20241024_013035.kmall.gz"
+    },
+    {
+      "gz_filename": "0050_20241024_020035.kmall.gz",
+      "kmall_filename": "0050_20241024_020035.kmall",
+      "url": "https://data.ngdc.noaa.gov/platforms/ocean/ships/ferdinand_r._hassler/FH2402T/multibeam/data/version1/MB/em2040/0050_20241024_020035.kmall.gz"
+    },
+    {
+      "gz_filename": "0051_20241024_023035.kmall.gz",
+      "kmall_filename": "0051_20241024_023035.kmall",
+      "url": "https://data.ngdc.noaa.gov/platforms/ocean/ships/ferdinand_r._hassler/FH2402T/multibeam/data/version1/MB/em2040/0051_20241024_023035.kmall.gz"
+    },
+    {
+      "gz_filename": "0052_20241024_030035.kmall.gz",
+      "kmall_filename": "0052_20241024_030035.kmall",
+      "url": "https://data.ngdc.noaa.gov/platforms/ocean/ships/ferdinand_r._hassler/FH2402T/multibeam/data/version1/MB/em2040/0052_20241024_030035.kmall.gz"
+    },
+    {
+      "gz_filename": "0053_20241024_033035.kmall.gz",
+      "kmall_filename": "0053_20241024_033035.kmall",
+      "url": "https://data.ngdc.noaa.gov/platforms/ocean/ships/ferdinand_r._hassler/FH2402T/multibeam/data/version1/MB/em2040/0053_20241024_033035.kmall.gz"
+    },
+    {
+      "gz_filename": "0054_20241024_040035.kmall.gz",
+      "kmall_filename": "0054_20241024_040035.kmall",
+      "url": "https://data.ngdc.noaa.gov/platforms/ocean/ships/ferdinand_r._hassler/FH2402T/multibeam/data/version1/MB/em2040/0054_20241024_040035.kmall.gz"
+    },
+    {
+      "gz_filename": "0055_20241024_043035.kmall.gz",
+      "kmall_filename": "0055_20241024_043035.kmall",
+      "url": "https://data.ngdc.noaa.gov/platforms/ocean/ships/ferdinand_r._hassler/FH2402T/multibeam/data/version1/MB/em2040/0055_20241024_043035.kmall.gz"
+    }
+  ]
+}

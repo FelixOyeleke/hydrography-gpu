@@ -1,0 +1,9 @@
+[package]
+name = "boresight-opt"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+kmall-rs = { path = "../kmall-rs" }
+raytrace-gpu = { path = "../raytrace-gpu" }
+rayon = "1.10"
